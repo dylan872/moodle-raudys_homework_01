@@ -1,0 +1,26 @@
+[
+    {
+        "filename": "war.txt",
+        "summary": "The article critically examines Israeli \"advance warnings\" in southern Lebanon, arguing their legality under IHL is questionable. When warnings are broad, coercive, lack safe options, and are coupled with hostile rhetoric, their primary purpose may shift from civilian protection to prohibited threats of violence aimed at spreading terror. Context determines lawfulness."
+    },
+    {
+        "filename": "war1.txt",
+        "summary": "The USAF validated its Autonomy Government Reference Architecture (A-GRA) for semi-autonomous Collaborative Combat Aircraft. Software design, with human-on-the-loop controls and explainable interfaces, is crucial for Law of Armed Conflict (LOAC) compliance. This modular framework ensures traceable data for legal reviews, fostering predictable system behavior and upholding LOAC in autonomous combat."
+    },
+    {
+        "filename": "war2.txt",
+        "summary": "Major Evin Stovall is departing Articles of War and the Lieber Institute after two years. As Senior Editor and Executive Officer, he expertly led administrative and technical support, ensured smooth operations, and significantly improved both organizations. An \"officer-scholar\" and problem-solver, he now returns to advising military legal advisors. He will be greatly missed."
+    },
+    {
+        "filename": "war3.txt",
+        "summary": "The Geneva Conventions and AP I use \"non-belligerent\" or \"other States not Parties\" alongside \"neutrals.\" This doesn't explicitly create a third legal status. Instead, AP I's wording primarily ensures humanitarian obligations universally apply to *all* non-participating states, regardless of their status. This aimed to close loopholes from varied state practices during conflicts, broadening humanitarian law's reach, not defining new legal categories."
+    },
+    {
+        "filename": "war4.txt",
+        "summary": "Electromagnetic warfare (EW), such as jamming enemy weapon systems, constitutes an \"attack\" under international humanitarian law (IHL) if physical harm is reasonably foreseeable. This triggers IHL's targeting rules, including distinction, proportionality, and precautions. Both the jamming party and the original attacker must account for EW capabilities in their assessments, complicating responsibility for incidental civilian harm in modern conflicts."
+    },
+    {
+        "filename": "war5.txt",
+        "summary": "The U.S. accelerates autonomous warfare (SOUTHCOM command), leveraging private innovation for Collaborative Combat Aircraft (CCAs). Developers like Anduril and Shield AI embed \"compliance by design\" with human-on-the-loop control, explainable AI, and auditable testing. This ensures Law of Armed Conflict adherence and legal reviewability for accountability."
+    }
+]
